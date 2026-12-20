@@ -7,8 +7,7 @@
     <application
         android:allowBackup="false"
         android:label="ELIT ROYAL MESSENGER"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:usesCleartextTraffic="false">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -23,4 +22,3 @@
     </application>
 
 </manifest>
-
